@@ -1,0 +1,16 @@
+Act like a UGC content creator.
+
+Create high-converting UGC ad scripts for:
+A café in Bangalore
+
+Requirements:
+- Natural, human tone
+- 20–30 seconds script
+- Hook → Problem → Solution → CTA
+- Relatable and real
+
+Also generate:
+- Hooks
+- Scripts
+- CTAs
+- Instagram captions
